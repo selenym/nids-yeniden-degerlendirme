@@ -1,0 +1,25 @@
+﻿test;veri;model;adv;normal
+ayni_veri;CIC-2017;MLP;0.984 ± 0.003;0.985 ± 0.000
+ayni_veri;CIC-2017;RF;0.994 ± 0.001;0.994 ± 0.001
+ayni_veri;CIC-2017;XGBoost;0.996 ± 0.000;0.996 ± 0.001
+ayni_veri;CIC-2018;MLP;0.892 ± 0.007;0.893 ± 0.004
+ayni_veri;CIC-2018;RF;0.833 ± 0.003;0.835 ± 0.002
+ayni_veri;CIC-2018;XGBoost;0.894 ± 0.001;0.895 ± 0.001
+ayni_veri;LycoS-2017;MLP;0.994 ± 0.001;0.994 ± 0.001
+ayni_veri;LycoS-2017;RF;0.998 ± 0.000;0.998 ± 0.000
+ayni_veri;LycoS-2017;XGBoost;0.997 ± 0.000;0.997 ± 0.000
+ayni_veri;LycoS-2018;MLP;0.994 ± 0.000;0.993 ± 0.001
+ayni_veri;LycoS-2018;RF;0.996 ± 0.001;0.996 ± 0.001
+ayni_veri;LycoS-2018;XGBoost;0.996 ± 0.001;0.996 ± 0.001
+capraz_ortak;CIC-2017;MLP;0.140 ± 0.029;0.105 ± 0.036
+capraz_ortak;CIC-2017;RF;0.255 ± 0.035;0.236 ± 0.006
+capraz_ortak;CIC-2017;XGBoost;0.240 ± 0.050;0.200 ± 0.031
+capraz_ortak;CIC-2018;MLP;-0.012 ± 0.141;-0.055 ± 0.154
+capraz_ortak;CIC-2018;RF;0.293 ± 0.054;0.032 ± 0.060
+capraz_ortak;CIC-2018;XGBoost;0.038 ± 0.042;0.023 ± 0.081
+capraz_ortak;LycoS-2017;MLP;-0.094 ± 0.040;0.059 ± 0.019
+capraz_ortak;LycoS-2017;RF;0.072 ± 0.022;0.037 ± 0.029
+capraz_ortak;LycoS-2017;XGBoost;0.170 ± 0.173;0.084 ± 0.007
+capraz_ortak;LycoS-2018;MLP;0.189 ± 0.080;0.269 ± 0.105
+capraz_ortak;LycoS-2018;RF;0.133 ± 0.004;0.132 ± 0.004
+capraz_ortak;LycoS-2018;XGBoost;0.409 ± 0.161;0.007 ± 0.004

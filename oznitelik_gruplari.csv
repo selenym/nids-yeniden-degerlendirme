@@ -1,0 +1,142 @@
+cift,oznitelik,grup,neden
+CIC,flow_duration,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,total_fwd_packets,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,total_backward_packets,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,total_length_of_fwd_packets,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,total_length_of_bwd_packets,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,fwd_packet_length_max,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,fwd_packet_length_min,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,fwd_packet_length_mean,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,fwd_packet_length_std,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,bwd_packet_length_max,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,bwd_packet_length_min,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,bwd_packet_length_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,bwd_packet_length_std,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,flow_bytes_s,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,flow_packets_s,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,flow_iat_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,flow_iat_std,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,flow_iat_max,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,flow_iat_min,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,fwd_iat_total,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,fwd_iat_mean,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,fwd_iat_std,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,fwd_iat_max,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,fwd_iat_min,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,bwd_iat_total,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,bwd_iat_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,bwd_iat_std,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,bwd_iat_max,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,bwd_iat_min,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,fwd_psh_flags,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,fwd_urg_flags,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,fwd_header_length,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+CIC,bwd_header_length,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+CIC,fwd_packets_s,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,bwd_packets_s,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,min_packet_length,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,max_packet_length,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,packet_length_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,packet_length_std,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,packet_length_variance,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,fin_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,syn_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,rst_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,psh_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,ack_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,urg_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,cwe_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,ece_flag_count,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+CIC,down_up_ratio,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,average_packet_size,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,avg_fwd_segment_size,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,avg_bwd_segment_size,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,subflow_fwd_packets,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,subflow_fwd_bytes,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,subflow_bwd_packets,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,subflow_bwd_bytes,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+CIC,init_win_bytes_forward,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+CIC,init_win_bytes_backward,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+CIC,act_data_pkt_fwd,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+CIC,min_seg_size_forward,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+CIC,active_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,active_std,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,active_max,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,active_min,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,idle_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,idle_std,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,idle_max,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+CIC,idle_min,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,ip_prot,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+LycoS,flow_duration,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,down_up_ratio,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,pkt_len_max,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,pkt_len_min,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,pkt_len_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,pkt_len_var,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,pkt_len_std,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,bytes_per_s,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,pkt_per_s,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,fwd_pkt_per_s,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,bwd_pkt_per_s,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,fwd_pkt_cnt,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_pkt_len_tot,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_pkt_len_max,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_pkt_len_min,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_pkt_len_mean,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_pkt_len_std,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_pkt_hdr_len_tot,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+LycoS,fwd_pkt_hdr_len_min,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+LycoS,fwd_non_empty_pkt_cnt,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,bwd_pkt_cnt,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_pkt_len_tot,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_pkt_len_max,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_pkt_len_min,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_pkt_len_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_pkt_len_std,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_pkt_hdr_len_tot,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+LycoS,bwd_pkt_hdr_len_min,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+LycoS,bwd_non_empty_pkt_cnt,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,iat_max,BELIRSIZ,kural eşleşmedi; elle bakılacak
+LycoS,iat_min,BELIRSIZ,kural eşleşmedi; elle bakılacak
+LycoS,iat_mean,BELIRSIZ,kural eşleşmedi; elle bakılacak
+LycoS,iat_std,BELIRSIZ,kural eşleşmedi; elle bakılacak
+LycoS,fwd_iat_tot,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_iat_max,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_iat_min,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_iat_mean,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_iat_std,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,bwd_iat_tot,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_iat_max,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_iat_min,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_iat_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_iat_std,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,active_max,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,active_min,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,active_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,active_std,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,idle_max,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,idle_min,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,idle_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,idle_std,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,flag_syn,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,flag_fin,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,flag_rst,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,flag_ack,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,flag_psh,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,fwd_flag_psh,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,bwd_flag_psh,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,flag_cwr,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,flag_ece,SABIT,protokol bayrakları; saldırı akışının anlamını bozar
+LycoS,fwd_bulk_bytes_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,fwd_bulk_pkt_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,fwd_bulk_rate_mean,TURETILMIS,"iki yönden hesaplanan, oran ya da süre; tek başına kontrol edilemez"
+LycoS,bwd_bulk_bytes_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_bulk_pkt_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_bulk_rate_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,fwd_subflow_bytes_mean,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,fwd_subflow_pkt_mean,DEGISEBILIR,saldırganın gönderdiği paketlerin boyutu/sayısı/aralığı; doldurma ve bekletmeyle artırılabilir
+LycoS,bwd_subflow_bytes_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,bwd_subflow_pkt_mean,SABIT,sunucudan gelen yön; saldırgan kontrol edemez
+LycoS,fwd_tcp_init_win_bytes,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
+LycoS,bwd_tcp_init_win_bytes,SABIT,protokol/başlık alanı; sunucu ve işletim sistemi belirler
